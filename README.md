@@ -1,0 +1,176 @@
+<div dir="rtl">
+
+# مقاطعي لثانوية الإمام البيهقي
+
+15 مقطع، كل واحد له صفحة فيها تفاصيله ولقطات من داخله.
+
+إعداد: عبدالله الخنبشي
+
+## توعية ومناسبات
+
+### [الدم.. سائل الحياة](blood/README.md)
+
+تجربة تحديد فصيلة الدم في مختبر المدرسة، من وخزة الإصبع إلى قراءة النتيجة.
+
+<p align="center" dir="rtl">
+<a href="blood/README.md"><img src="previews/blood-01.jpg" width="49%" alt="شاشة العنوان: الدم سائل الحياة، تجربة عملية في مختبر المدرسة"></a>
+<a href="blood/README.md"><img src="previews/blood-04.jpg" width="49%" alt="مقارنة بين عينة متكتلة وعينة بدون تكتل"></a>
+</p>
+
+### [السلامة المرورية والعبور الآمن](road-safety/README.md)
+
+خمس قواعد للعبور الآمن، وأرقام توضح أثر حوادث الطرق.
+
+<p align="center" dir="rtl">
+<a href="road-safety/README.md"><img src="previews/road-safety-01.jpg" width="49%" alt="شاشة العنوان مع لوحة قف"></a>
+<a href="road-safety/README.md"><img src="previews/road-safety-03.jpg" width="49%" alt="قواعد العبور الآمن الخمس"></a>
+</p>
+
+### [ما هو السكري؟](what-is-diabetes/README.md)
+
+الخلية باب مقفل، والأنسولين مفتاحه. دقيقة واحدة عن المرض وعلاماته والوقاية منه.
+
+<p align="center" dir="rtl">
+<a href="what-is-diabetes/README.md"><img src="previews/what-is-diabetes-01.jpg" width="24%" alt="شاشة البداية: اليوم العالمي للسكري، 14 نوفمبر"></a>
+<a href="what-is-diabetes/README.md"><img src="previews/what-is-diabetes-03.jpg" width="24%" alt="الأنسولين مفتاح يُدخل السكر إلى الخلايا لتتحوّل إلى طاقة"></a>
+<a href="what-is-diabetes/README.md"><img src="previews/what-is-diabetes-05.jpg" width="24%" alt="علامات تستحق انتباهك: أربع علامات للسكري"></a>
+<a href="what-is-diabetes/README.md"><img src="previews/what-is-diabetes-06.jpg" width="24%" alt="مثلث الوقاية: الحركة والغذاء والفحص الدوري"></a>
+</p>
+
+### [تجربة السكري في المدرسة](diabetes-at-school/README.md)
+
+فعالية اليوم العالمي للسكري في المدرسة: فحص للمنسوبين، ولعبتان بالبكسل عن الوقاية.
+
+<p align="center" dir="rtl">
+<a href="diabetes-at-school/README.md"><img src="previews/diabetes-at-school-01.jpg" width="24%" alt="صورة مع أدوات الفحص وعنوان اليوم العالمي للسكري"></a>
+<a href="diabetes-at-school/README.md"><img src="previews/diabetes-at-school-02.jpg" width="24%" alt="لعبتان بالبكسل عن الوقاية والفحص المبكر"></a>
+<a href="diabetes-at-school/README.md"><img src="previews/diabetes-at-school-03.jpg" width="24%" alt="فحص السكر لمنسوبي المدرسة"></a>
+<a href="diabetes-at-school/README.md"><img src="previews/diabetes-at-school-04.jpg" width="24%" alt="جهاز قياس السكر وعبارة اعرف رقمك"></a>
+</p>
+
+### [اليوم العالمي لمكافحة الفساد](anti-corruption-day/README.md)
+
+ما هو الفساد، وماذا يفعل بالمجتمع، وكيف نواجهه، في أقل من دقيقة.
+
+<p align="center" dir="rtl">
+<a href="anti-corruption-day/README.md"><img src="previews/anti-corruption-day-01.jpg" width="49%" alt="اليوم العالمي لمكافحة الفساد، 9 ديسمبر"></a>
+<a href="anti-corruption-day/README.md"><img src="previews/anti-corruption-day-04.jpg" width="49%" alt="النزاهة والشفافية والإبلاغ والمحاسبة"></a>
+</p>
+
+### [النزاهة ومكافحة الفساد](integrity/README.md)
+
+مقطع لمسابقة نزاهة: مشهد بكسل، وثلاث ركائز، وعهد من أربعة التزامات.
+
+<p align="center" dir="rtl">
+<a href="integrity/README.md"><img src="previews/integrity-02.jpg" width="49%" alt="مشهد بكسل: اختار الأمانة فأضاء الطريق"></a>
+<a href="integrity/README.md"><img src="previews/integrity-04.jpg" width="49%" alt="عهدي أن أكون نزيهًا: أربعة التزامات"></a>
+</p>
+
+## المعلم والتعليم
+
+### [ميثاق أخلاقيات مهنة التعليم](teaching-ethics/README.md)
+
+أربعة محاور تعرّف بالميثاق، من الوعي به إلى المتابعة والتقويم.
+
+<p align="center" dir="rtl">
+<a href="teaching-ethics/README.md"><img src="previews/teaching-ethics-01.jpg" width="49%" alt="التعليم رسالة قبل أن يكون مهنة"></a>
+<a href="teaching-ethics/README.md"><img src="previews/teaching-ethics-03.jpg" width="49%" alt="المحور الأول: الوعي بالميثاق"></a>
+</p>
+
+### [الرخصة المهنية للمعلم وأهميتها](teacher-license/README.md)
+
+ما هي الرخصة المهنية، ولماذا تهم المعلم، وما المعايير التي تقوم عليها.
+
+<p align="center" dir="rtl">
+<a href="teacher-license/README.md"><img src="previews/teacher-license-02.jpg" width="49%" alt="تعريف الرخصة المهنية"></a>
+<a href="teacher-license/README.md"><img src="previews/teacher-license-03.jpg" width="49%" alt="ثلاث بطاقات عن أهمية الرخصة ورؤية المملكة 2030"></a>
+</p>
+
+### [التطوير المهني للمعلم](teacher-development/README.md)
+
+رحلة تعلّم لا تتوقف: معنى التطوير المهني، وأثره على الطلاب، ودور المدرسة فيه.
+
+<p align="center" dir="rtl">
+<a href="teacher-development/README.md"><img src="previews/teacher-development-01.jpg" width="49%" alt="شاشة العنوان: التطوير المهني للمعلم وأهميته"></a>
+<a href="teacher-development/README.md"><img src="previews/teacher-development-04.jpg" width="49%" alt="رابعًا، حرص المدرسة على تطوير معلميها"></a>
+</p>
+
+### [أساليب التقويم وأهميتها](assessment-methods/README.md)
+
+ثمانية أساليب للتقويم، وثلاث خطوات تجعل الحصة مميزة.
+
+<p align="center" dir="rtl">
+<a href="assessment-methods/README.md"><img src="previews/assessment-methods-03.jpg" width="49%" alt="ثماني بطاقات لأساليب التقويم"></a>
+<a href="assessment-methods/README.md"><img src="previews/assessment-methods-04.jpg" width="49%" alt="ثلاث خطوات تصنع الفرق"></a>
+</p>
+
+### [التعلّم عبر اللعب](play-to-learn/README.md)
+
+تعريف بمسابقة تصميم الألعاب التعليمية، بأسلوب ألعاب البكسل القديمة.
+
+<p align="center" dir="rtl">
+<a href="play-to-learn/README.md"><img src="previews/play-to-learn-01.jpg" width="24%" alt="شاشة العنوان: مسابقة التعلم عبر اللعب"></a>
+<a href="play-to-learn/README.md"><img src="previews/play-to-learn-02.jpg" width="24%" alt="هدف المسابقة: تحويل أفكار الطلبة إلى ألعاب تعليمية"></a>
+<a href="play-to-learn/README.md"><img src="previews/play-to-learn-03.jpg" width="24%" alt="المرحلة الرابعة: التحكيم والتأهل على درج بكسل"></a>
+<a href="play-to-learn/README.md"><img src="previews/play-to-learn-04.jpg" width="24%" alt="شاشة الختام: فكرتك تستحق أن تُلعب"></a>
+</p>
+
+## موهبة والتقنية
+
+### [الموهبة والموهوبون](giftedness/README.md)
+
+ما هي الموهبة، وفي أي مجالات تظهر، وكيف تنميها.
+
+<p align="center" dir="rtl">
+<a href="giftedness/README.md"><img src="previews/giftedness-01.jpg" width="24%" alt="شاشة العنوان: الموهبة والموهوبون"></a>
+<a href="giftedness/README.md"><img src="previews/giftedness-02.jpg" width="24%" alt="مجالات الموهبة الأربعة"></a>
+<a href="giftedness/README.md"><img src="previews/giftedness-03.jpg" width="24%" alt="نظرية الحلقات الثلاث: قدرات وإبداع وإصرار"></a>
+<a href="giftedness/README.md"><img src="previews/giftedness-04.jpg" width="24%" alt="الموهبة وحدها لا تكفي، وخمس خطوات لتنميتها"></a>
+</p>
+
+### [مسابقة كاوست للرياضيات](kaust-math/README.md)
+
+تعريف الطلاب بالمسابقة: ماذا يستفيدون منها، ومواعيدها، ودعوة للتسجيل.
+
+<p align="center" dir="rtl">
+<a href="kaust-math/README.md"><img src="previews/kaust-math-01.jpg" width="24%" alt="تعريف بمسابقة كاوست للرياضيات"></a>
+<a href="kaust-math/README.md"><img src="previews/kaust-math-02.jpg" width="24%" alt="ماذا نستفيد من المسابقة؟"></a>
+<a href="kaust-math/README.md"><img src="previews/kaust-math-03.jpg" width="24%" alt="المحطات الزمنية للمسابقة"></a>
+<a href="kaust-math/README.md"><img src="previews/kaust-math-04.jpg" width="24%" alt="شاشة الختام ودعوة للتسجيل"></a>
+</p>
+
+### [بيبراس](bebras/README.md)
+
+مسابقة التفكير المنطقي مع تحديين محلولين يجربهما المشاهد بنفسه.
+
+<p align="center" dir="rtl">
+<a href="bebras/README.md"><img src="previews/bebras-01.jpg" width="24%" alt="شاشة العنوان: بيبراس للمعلوماتية"></a>
+<a href="bebras/README.md"><img src="previews/bebras-02.jpg" width="24%" alt="التحدي الأول: أوامر القندس على الشبكة"></a>
+<a href="bebras/README.md"><img src="previews/bebras-03.jpg" width="24%" alt="التحدي الثاني وجوابه: 6 دقائق"></a>
+<a href="bebras/README.md"><img src="previews/bebras-04.jpg" width="24%" alt="شاشة الختام ودعوة للتسجيل"></a>
+</p>
+
+### [شرح تطبيق كلود](claude-app/README.md)
+
+ورشة قدمها طالب لزملائه عن الاستفادة من الذكاء الاصطناعي في التعلّم والإبداع.
+
+<p align="center" dir="rtl">
+<a href="claude-app/README.md"><img src="previews/claude-app-01.jpg" width="49%" alt="شاشة العنوان: شرح تطبيق كلود"></a>
+<a href="claude-app/README.md"><img src="previews/claude-app-02.jpg" width="49%" alt="طالب يشرح أمام شاشة الفصل"></a>
+</p>
+
+## الحقوق
+
+المقاطع كلها من شغلي وسويتها للمدرسة. تقدر تاخذ منها وتستخدمها، **بشرط إنك تاخذ إذني أول وتبقي اسم صاحبها مع أي نسخة**:
+
+> مقاطع ثانوية الإمام البيهقي، عبدالله الخنبشي (Abdullah-z3tr)<br>
+> https://github.com/Abdullah-z3tr
+
+الإذن ما يشمل هذي الأشياء لأن لها حقوقها:
+
+- **الشعارات:** شعار المدرسة ووزارة التعليم وموهبة وكاوست ورؤية 2030، كل شعار لجهته.
+- **الصور الجاهزة داخل بعض المقاطع:** حقوقها لأصحابها.
+- **صور الطلاب والمعلمين:** تخص أصحابها.
+- **الخطوط:** لكل خط رخصته.
+
+</div>
