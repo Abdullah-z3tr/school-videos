@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مكتبة المقاطع</title>
+<meta name="claude:search" content="مكتبة إلكترونية بسيطة لمقاطع مدرسة ثانوية. يتصفح الزائر المقاطع حسب القسم، وكل مقطع له عنوان وصورة مصغرة من نفس المقطع، وبالضغط عليه يشتغل في نافذة داخل الصفحة. ترويسة زرقاء فيها شريط صور متحرك، وبطاقات على خلفية فاتحة. تشبه مكتبة فيديو أو أرشيف مقاطع.">
+<meta name="theme-color" content="#1C36C4">
+<style>
+@font-face{font-family:Plex;src:url(fonts/IBMPlexSansArabic-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url(fonts/IBMPlexSansArabic-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Plex;src:url(fonts/IBMPlexSansArabic-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Plex;src:url(fonts/IBMPlexSansArabic-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light dark;
+--bg:light-dark(#F5F5F1,#0E1220);--card:light-dark(#FFFFFF,#171C30);--ink:light-dark(#121521,#EEF0F7);--mute:light-dark(#5B6072,#A3A9BF);
+--blue:#1C36C4;--blue2:#14279A;--hot:#FF5B2E;--line:light-dark(#E4E4DE,#262C45)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Plex,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit}
+a{color:inherit}
+
+/* ترويسة */
+header{position:relative;background:var(--blue);color:#fff;overflow:hidden;padding:28px 20px 0;isolation:isolate}
+header::after{content:"";position:absolute;inset:auto 0 0;height:70px;background:linear-gradient(transparent,var(--blue2));z-index:-1}
+.top{max-width:1180px;margin:0 auto;position:relative;z-index:3}
+.school{font-size:14px;font-weight:500;opacity:.82;margin:0}
+h1{font-size:clamp(34px,8.5vw,56px);line-height:1.05;font-weight:700;margin:6px 0 10px;letter-spacing:0}
+.lead{margin:0;font-size:16px;opacity:.9;max-width:34em}
+.lead b{font-weight:700;color:#fff}
+.reel{position:relative;z-index:1;margin:calc(30px + 4vw) -20px 0;height:clamp(170px,34vw,290px);transform:rotate(-3deg) scale(1.08);transform-origin:center}
+.row{display:flex;gap:10px;width:max-content;animation:drift 70s linear infinite;will-change:transform}
+.row+.row{margin-top:10px;animation-duration:85s;animation-direction:reverse}
+.row img{width:clamp(130px,24vw,220px);height:auto;aspect-ratio:16/9;border-radius:10px;display:block;object-fit:cover;opacity:.92;box-shadow:0 8px 22px rgba(0,0,30,.35)}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(50%)}}
+
+/* أقسام */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 20px;max-width:1220px;margin:0 auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 16px;font-size:15px;font-weight:500;cursor:pointer;min-height:44px;transition:background .25s,color .25s,border-color .25s}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.card:focus-visible,.btn:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+
+main{max-width:1220px;margin:0 auto;padding:8px 20px 40px}
+section{padding-top:22px}
+h2{font-size:21px;font-weight:700;margin:0 0 14px;display:flex;align-items:baseline;gap:10px}
+h2 small{font-size:14px;font-weight:500;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:22px 18px}
+@media(max-width:540px){.grid{grid-template-columns:minmax(0,1fr)}}
+
+.card{display:block;width:100%;align-self:start;text-align:start;background:none;border:0;padding:0;cursor:pointer;
+opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.card.in{opacity:1;transform:none}
+.pic{position:relative;display:block;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--line)}
+.pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.pic::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.play{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:var(--hot);display:grid;place-items:center;box-shadow:0 6px 16px rgba(255,91,46,.35);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.play svg{width:16px;height:16px;fill:#fff;transform:translateX(1px)}
+.dur{position:absolute;left:10px;bottom:10px;background:rgba(10,12,24,.78);color:#fff;font-size:13px;font-weight:600;padding:2px 8px;border-radius:6px;direction:ltr}
+.name{display:block;font-size:17px;font-weight:600;line-height:1.45;margin:12px 2px 0}
+.sub{display:block;font-size:14px;color:var(--mute);margin:2px 2px 0}
+@media(hover:hover){.card:hover .pic img{transform:scale(1.05)}.card:hover .play{transform:scale(1.1)}}
+.card:active .pic{transform:scale(.98);transition:transform .15s}
+
+footer{text-align:center;color:var(--mute);font-size:14px;padding:10px 20px 96px}
+
+/* المشغل */
+.sheet{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;visibility:hidden}
+.sheet.open{visibility:visible}
+.veil{position:absolute;inset:0;background:rgba(6,8,18,.82);opacity:0;transition:opacity .4s}
+.sheet.open .veil{opacity:1}
+.box{position:relative;width:min(960px,100%);background:var(--card);border-radius:18px;overflow:hidden;
+opacity:0;transform:translateY(24px) scale(.98);transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1)}
+.sheet.open .box{opacity:1;transform:none}
+.box.tall{width:min(440px,100%)}
+.frame{position:relative;aspect-ratio:16/9;background:#000}
+.box.tall .frame{aspect-ratio:9/16;max-height:min(72vh,780px);margin:0 auto;box-shadow:0 0 0 100vmax #000;clip-path:inset(0 -100vmax)}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.meta{display:flex;align-items:center;gap:12px;padding:14px 16px 16px}
+.meta div{flex:1}
+.meta h3{margin:0;font-size:18px;font-weight:700;line-height:1.4}
+.meta p{margin:0;font-size:14px;color:var(--mute)}
+.btn{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:12px;min-height:44px;padding:0 14px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer}
+.x{position:absolute;top:10px;left:10px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:rgba(10,12,24,.7);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center}
+@media(max-width:540px){.sheet{padding:0;place-items:end stretch}.box,.box.tall{width:100%;border-radius:18px 18px 0 0;transform:translateY(40px)}.box.tall .frame{max-height:68vh}.meta{padding-bottom:calc(max(16px,env(safe-area-inset-bottom)) + 58px)}}
+
+@media(prefers-reduced-motion:reduce){.row{animation:none}.card{opacity:1;transform:none;transition:none}.pic img,.play,.box,.veil{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <p class="school">ثانوية الإمام البيهقي</p>
+    <h1>مكتبة المقاطع</h1>
+    <p class="lead"><b id="count">15 مقطعًا</b> من مقاطع المدرسة. اضغط على أي مقطع ويشتغل لك مباشرة.</p>
+  </div>
+  <div class="reel" aria-hidden="true"><div class="row" id="r1"></div><div class="row" id="r2"></div></div>
+</header>
+
+<nav aria-label="الأقسام"><div class="chips" id="chips"></div></nav>
+<main id="list"></main>
+<footer>ثانوية الإمام البيهقي</footer>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="st">
+  <div class="veil" id="veil"></div>
+  <div class="box" id="box">
+    <button class="x" id="x" aria-label="إغلاق">×</button>
+    <div class="frame" id="frame"></div>
+    <div class="meta">
+      <div><h3 id="st"></h3><p id="ss"></p></div>
+      <a class="btn" id="open" href="#" target="_blank" rel="noopener">افتح في درايف</a>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+const V=[
+ {sec:"توعية ومناسبات",t:"الدم.. سائل الحياة",id:"1kWwDbUsT-dUzMFQmNUot_kn4OsXBd2Or",d:"1:53"},
+ {sec:"توعية ومناسبات",t:"السلامة المرورية والعبور الآمن",id:"1csSjM6ZUVJaU3N1xTmsRInhjc6nyHR6w",d:"1:13"},
+ {sec:"توعية ومناسبات",t:"ما هو السكري؟",s:"تعريف بالمرض وعلاماته والوقاية منه",id:"1KWnUeu3OYImHjeMR_xVUSGsrSi0V0sVp",d:"1:00",v:1},
+ {sec:"توعية ومناسبات",t:"تجربة السكري في المدرسة",s:"اليوم العالمي للسكري",id:"1A2V_A1zE7Cv31EA7-9J7NqBMR8IxG87G",d:"1:32",v:1},
+ {sec:"توعية ومناسبات",t:"اليوم العالمي لمكافحة الفساد",id:"1hXkc60yVQGOAi1mE-pRd7n5pKpLvQW22",d:"0:55"},
+ {sec:"توعية ومناسبات",t:"النزاهة ومكافحة الفساد",id:"1lfhlJn8j7ByC21ZgOtUOBkFgOAxu-ThK",d:"1:08"},
+ {sec:"المعلم والتعليم",t:"ميثاق أخلاقيات مهنة التعليم",id:"1d-ZyD5OdD6eUuoRInYSuAjKpQktN-s4T",d:"2:18"},
+ {sec:"المعلم والتعليم",t:"الرخصة المهنية للمعلم وأهميتها",id:"1yHh4mySK-n0oQ7t8DxERZvbHDlXXtrpf",d:"1:27"},
+ {sec:"المعلم والتعليم",t:"التطوير المهني للمعلم",s:"أهميته وحرص المدرسة عليه",id:"1NziVXyJLvNShjIl6yMcqjGQ3Hai7VTni",d:"1:14"},
+ {sec:"المعلم والتعليم",t:"أساليب التقويم وأهميتها",s:"في تنفيذ حصة مميزة",id:"1jMafWvcY_u_hWZDgGUQMG5MB5E7f2BE3",d:"1:40"},
+ {sec:"المعلم والتعليم",t:"التعلّم عبر اللعب",id:"1pu2RrbgWfFNUbYo3FiW03i3T1VHsfnFi",d:"1:40",v:1},
+ {sec:"موهبة والتقنية",t:"الموهبة والموهوبون",id:"1I2utfQTdPF3nIDzkH3iQlQNwcVsb8wCu",d:"1:29",v:1},
+ {sec:"موهبة والتقنية",t:"مسابقة كاوست للرياضيات",s:"موهبة",id:"1hC_4sUkv2HOf2MByngY2l2LESSgEeWdT",d:"1:31",v:1},
+ {sec:"موهبة والتقنية",t:"بيبراس",s:"موهبة",id:"1RxuGMZzkV7Wg2o72f8lfhR3gcZtOwTGY",d:"1:29",v:1},
+ {sec:"موهبة والتقنية",t:"شرح تطبيق كلود",id:"1fVNy1LsVdmsyUC_UZcFSHo13WmxBjWew",d:"1:06"}
+];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const secs=[...new Set(V.map(x=>x.sec))];
+const img=(x,cls)=>`<img src="thumbs/${x.id}-s.webp" srcset="thumbs/${x.id}-s.webp 480w, thumbs/${x.id}.webp 960w" sizes="(max-width:540px) 92vw, 300px" width="480" height="270" alt="" loading="lazy" decoding="async"${cls||''}>`;
+
+// شريط الصور
+const half=Math.ceil(V.length/2), a=V.slice(0,half), b=V.slice(half);
+const strip=l=>l.concat(l).map(x=>`<img src="thumbs/${x.id}-s.webp" alt="" width="480" height="270">`).join('');
+$('r1').innerHTML=strip(a.concat(a)); $('r2').innerHTML=strip(b.concat(b,b));
+
+// الأقسام
+$('chips').innerHTML=['الكل',...secs].map((s,i)=>`<button class="chip" data-s="${esc(s)}" aria-pressed="${i==0}">${esc(s)}</button>`).join('');
+$('list').innerHTML=secs.map(s=>{const l=V.map((x,i)=>({...x,i})).filter(x=>x.sec==s);return `<section data-s="${esc(s)}"><h2>${esc(s)} <small>${l.length} مقاطع</small></h2><div class="grid">${
+ l.map(x=>`<button class="card" data-i="${x.i}" aria-label="شغّل ${esc(x.t)}"><span class="pic">${img(x)}<span class="play"><svg viewBox="0 0 16 16"><path d="M3 1.8v12.4c0 .7.8 1.2 1.4.8l10-6.2c.6-.4.6-1.2 0-1.6l-10-6.2C3.8.6 3 1.1 3 1.8z"/></svg></span><span class="dur">${x.d}</span></span><span class="name">${esc(x.t)}</span>${x.s?`<span class="sub">${esc(x.s)}</span>`:''}</button>`).join('')
+}</div></section>`}).join('');
+
+// ظهور ناعم
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const c=e.target,k=[...c.parentNode.children].indexOf(c);c.style.transitionDelay=(k%3)*70+'ms';c.classList.add('in');io.unobserve(c)}}),{rootMargin:'0px 0px -6% 0px'});
+const watch=()=>document.querySelectorAll('.card:not(.in)').forEach(c=>io.observe(c));
+watch();
+
+$('chips').addEventListener('click',e=>{
+ const btn=e.target.closest('.chip'); if(!btn) return;
+ document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c==btn));
+ const s=btn.dataset.s;
+ document.querySelectorAll('main section').forEach(sec=>{sec.hidden=!(s=='الكل'||sec.dataset.s==s)});
+ btn.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});
+ const top=$('list').getBoundingClientRect().top+scrollY-70;
+ if(scrollY>top) scrollTo({top,behavior:'smooth'});
+});
+
+// المشغل
+let last=null;
+function show(i){
+ const x=V[i]; if(!x) return;
+ last=document.activeElement;
+ $('box').classList.toggle('tall',!!x.v);
+ $('frame').innerHTML=`<iframe src="https://drive.google.com/file/d/${x.id}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(x.t)}"></iframe>`;
+ $('st').textContent=x.t; $('ss').textContent=x.s||x.sec;
+ $('open').href=`https://drive.google.com/file/d/${x.id}/view`;
+ $('sheet').classList.add('open'); document.body.style.overflow='hidden';
+ $('x').focus();
+}
+function hide(){
+ $('sheet').classList.remove('open'); document.body.style.overflow='';
+ setTimeout(()=>{if(!$('sheet').classList.contains('open'))$('frame').innerHTML=''},450);
+ if(last) last.focus();
+}
+const route=()=>{const m=location.hash.match(/^#v(\d+)$/); m?show(+m[1]-1):(pushed=false,hide())};
+let pushed=false;
+$('list').addEventListener('click',e=>{const c=e.target.closest('.card'); if(c){pushed=true; location.hash='v'+(+c.dataset.i+1)}});
+const close=()=>{ if(pushed){pushed=false;history.back()} else {try{history.replaceState(null,'',location.pathname+location.search)}catch(_){} hide()} };
+$('x').addEventListener('click',close); $('veil').addEventListener('click',close);
+addEventListener('keydown',e=>{if(e.key=='Escape'&&$('sheet').classList.contains('open'))close()});
+addEventListener('hashchange',route);
+if(location.hash) route();
+}
+</script>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 # مقاطعي لثانوية الإمام البيهقي
 
-15 مقطع، كل واحد له صفحة فيها تفاصيله ولقطات من داخله.
+15 مقطع، كل واحد له صفحة فيها تفاصيله مشهد بمشهد ولقطات من داخله. ومعها [موقع المكتبة](#مكتبة-المقاطع) اللي يجمعها، و[ملف الباركودات](#باركودات-المقاطع).
 
 إعداد: عبدالله الخنبشي
 
@@ -19,7 +19,7 @@
 
 ### [السلامة المرورية والعبور الآمن](road-safety/README.md)
 
-خمس قواعد للعبور الآمن، وأرقام توضح أثر حوادث الطرق.
+خمس قواعد للعبور الآمن، وأرقام توضح أثر حوادث الطرق، ولقطات من محاضرة المدرسة.
 
 <p align="center" dir="rtl">
 <a href="road-safety/README.md"><img src="previews/road-safety-01.jpg" width="49%" alt="شاشة العنوان مع لوحة قف"></a>
@@ -54,7 +54,7 @@
 
 <p align="center" dir="rtl">
 <a href="anti-corruption-day/README.md"><img src="previews/anti-corruption-day-01.jpg" width="49%" alt="اليوم العالمي لمكافحة الفساد، 9 ديسمبر"></a>
-<a href="anti-corruption-day/README.md"><img src="previews/anti-corruption-day-04.jpg" width="49%" alt="النزاهة والشفافية والإبلاغ والمحاسبة"></a>
+<a href="anti-corruption-day/README.md"><img src="previews/anti-corruption-day-04.jpg" width="49%" alt="لوحة الشفافية: وضوح الإجراءات وإتاحة المعلومة"></a>
 </p>
 
 ### [النزاهة ومكافحة الفساد](integrity/README.md)
@@ -130,7 +130,7 @@
 
 ### [مسابقة كاوست للرياضيات](kaust-math/README.md)
 
-تعريف الطلاب بالمسابقة: ماذا يستفيدون منها، ومواعيدها، ودعوة للتسجيل.
+تعريف الطلاب بالمسابقة: ماذا يستفيدون منها، ورسومها ومواعيدها، وكيف يسجّلون.
 
 <p align="center" dir="rtl">
 <a href="kaust-math/README.md"><img src="previews/kaust-math-01.jpg" width="24%" alt="تعريف بمسابقة كاوست للرياضيات"></a>
@@ -159,9 +159,28 @@
 <a href="claude-app/README.md"><img src="previews/claude-app-02.jpg" width="49%" alt="طالب يشرح أمام شاشة الفصل"></a>
 </p>
 
+## مكتبة المقاطع
+
+موقع يجمع المقاطع كلها، وكل مقطع يشتغل داخل الصفحة. [ادخل الموقع](https://bayhaqi-library.netlify.app/)، أو شوف [تفاصيله وكوده](videos-library/README.md).
+
+<p align="center" dir="rtl">
+<a href="videos-library/README.md"><img src="previews/library-computer-top.jpg" width="49%" alt="الصفحة الأولى من مكتبة المقاطع"></a>
+<a href="videos-library/README.md"><img src="previews/library-computer-cards.jpg" width="49%" alt="بطاقات المقاطع في المكتبة"></a>
+</p>
+
+## باركودات المقاطع
+
+[ملف PDF جاهز للطباعة](barcodes/videos-barcodes.pdf) فيه باركود لكل مقطع، تصوّره بالجوال ويفتح لك. و[صفحاته هنا](barcodes/README.md).
+
+<p align="center" dir="rtl">
+<a href="barcodes/README.md"><img src="previews/barcodes-1.jpg" width="32%" alt="باركودات توعية ومناسبات، من 1 إلى 6"></a>
+<a href="barcodes/README.md"><img src="previews/barcodes-2.jpg" width="32%" alt="باركودات المعلم والتعليم، من 7 إلى 11"></a>
+<a href="barcodes/README.md"><img src="previews/barcodes-3.jpg" width="32%" alt="باركودات موهبة والتقنية، من 12 إلى 15"></a>
+</p>
+
 ## الحقوق
 
-المقاطع كلها من شغلي وسويتها للمدرسة. تقدر تاخذ منها وتستخدمها، **بشرط إنك تاخذ إذني أول وتبقي اسم صاحبها مع أي نسخة**:
+المقاطع كلها من شغلي وسويتها للمدرسة، ومعها المكتبة وملف الباركودات. تقدر تاخذ منها وتستخدمها، **بشرط إنك تاخذ إذني أول وتبقي اسم صاحبها مع أي نسخة**:
 
 > مقاطع ثانوية الإمام البيهقي، عبدالله الخنبشي (Abdullah-z3tr)<br>
 > https://github.com/Abdullah-z3tr
