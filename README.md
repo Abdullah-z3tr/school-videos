@@ -72,7 +72,7 @@
 0:55 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v5) · [التفاصيل واللقطات](anti-corruption-day/README.md)
 
 <p align="center" dir="rtl">
-<a href="anti-corruption-day/README.md"><img src="previews/anti-corruption-day-01.jpg" width="49%" alt="اليوم العالمي لمكافحة الفساد، 9 ديسمبر"></a>
+<a href="anti-corruption-day/README.md"><img src="previews/anti-corruption-day-00.jpg" width="49%" alt="يد تمد مالًا وكف يرفضه، وعبارة لا للفساد"></a>
 <a href="anti-corruption-day/README.md"><img src="previews/anti-corruption-day-04.jpg" width="49%" alt="لوحة الشفافية: وضوح الإجراءات وإتاحة المعلومة"></a>
 </p>
 
