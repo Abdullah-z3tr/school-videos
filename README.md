@@ -2,15 +2,26 @@
 
 # مقاطعي لثانوية الإمام البيهقي
 
-15 مقطع، كل واحد له صفحة فيها تفاصيله مشهد بمشهد ولقطات من داخله. ومعها [موقع المكتبة](#مكتبة-المقاطع) اللي يجمعها، و[ملف الباركودات](#باركودات-المقاطع).
+15 مقطعًا صنعتها لمدرستي، من التوعية الصحية إلى المسابقات العلمية. لكل مقطع صفحة تشرحه مشهدًا بمشهد مع لقطات من داخله.
 
-إعداد: عبدالله الخنبشي
+**إعداد:** عبدالله خالد الخنبشي<br>
+**شاهدها كلها:** [موقع مكتبة المقاطع](https://bayhaqi-library.netlify.app/)
+
+| القسم | المقاطع |
+|:--|:--|
+| [توعية ومناسبات](#توعية-ومناسبات) | الدم، والسلامة المرورية، والسكري، ومكافحة الفساد، والنزاهة |
+| [المعلم والتعليم](#المعلم-والتعليم) | أخلاقيات المهنة، والرخصة المهنية، والتطوير المهني، والتقويم، والتعلّم عبر اللعب |
+| [موهبة والتقنية](#موهبة-والتقنية) | الموهبة، وكاوست للرياضيات، وبيبراس، وتطبيق كلود |
+| [مكتبة المقاطع](#مكتبة-المقاطع) | الموقع الذي يجمعها وكوده |
+| [باركودات المقاطع](#باركودات-المقاطع) | ملف جاهز للطباعة |
 
 ## توعية ومناسبات
 
 ### [الدم.. سائل الحياة](blood/README.md)
 
 تجربة تحديد فصيلة الدم في مختبر المدرسة، من وخزة الإصبع إلى قراءة النتيجة.
+
+1:53 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v1) · [التفاصيل واللقطات](blood/README.md)
 
 <p align="center" dir="rtl">
 <a href="blood/README.md"><img src="previews/blood-01.jpg" width="49%" alt="شاشة العنوان: الدم سائل الحياة، تجربة عملية في مختبر المدرسة"></a>
@@ -21,6 +32,8 @@
 
 خمس قواعد للعبور الآمن، وأرقام توضح أثر حوادث الطرق، ولقطات من محاضرة المدرسة.
 
+1:13 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v2) · [التفاصيل واللقطات](road-safety/README.md)
+
 <p align="center" dir="rtl">
 <a href="road-safety/README.md"><img src="previews/road-safety-01.jpg" width="49%" alt="شاشة العنوان مع لوحة قف"></a>
 <a href="road-safety/README.md"><img src="previews/road-safety-03.jpg" width="49%" alt="قواعد العبور الآمن الخمس"></a>
@@ -29,6 +42,8 @@
 ### [ما هو السكري؟](what-is-diabetes/README.md)
 
 الخلية باب مقفل، والأنسولين مفتاحه. دقيقة واحدة عن المرض وعلاماته والوقاية منه.
+
+1:00 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v3) · [التفاصيل واللقطات](what-is-diabetes/README.md)
 
 <p align="center" dir="rtl">
 <a href="what-is-diabetes/README.md"><img src="previews/what-is-diabetes-01.jpg" width="24%" alt="شاشة البداية: اليوم العالمي للسكري، 14 نوفمبر"></a>
@@ -41,6 +56,8 @@
 
 فعالية اليوم العالمي للسكري في المدرسة: فحص للمنسوبين، ولعبتان بالبكسل عن الوقاية.
 
+1:32 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v4) · [التفاصيل واللقطات](diabetes-at-school/README.md)
+
 <p align="center" dir="rtl">
 <a href="diabetes-at-school/README.md"><img src="previews/diabetes-at-school-01.jpg" width="24%" alt="صورة مع أدوات الفحص وعنوان اليوم العالمي للسكري"></a>
 <a href="diabetes-at-school/README.md"><img src="previews/diabetes-at-school-02.jpg" width="24%" alt="لعبتان بالبكسل عن الوقاية والفحص المبكر"></a>
@@ -52,6 +69,8 @@
 
 ما هو الفساد، وماذا يفعل بالمجتمع، وكيف نواجهه، في أقل من دقيقة.
 
+0:55 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v5) · [التفاصيل واللقطات](anti-corruption-day/README.md)
+
 <p align="center" dir="rtl">
 <a href="anti-corruption-day/README.md"><img src="previews/anti-corruption-day-01.jpg" width="49%" alt="اليوم العالمي لمكافحة الفساد، 9 ديسمبر"></a>
 <a href="anti-corruption-day/README.md"><img src="previews/anti-corruption-day-04.jpg" width="49%" alt="لوحة الشفافية: وضوح الإجراءات وإتاحة المعلومة"></a>
@@ -60,6 +79,8 @@
 ### [النزاهة ومكافحة الفساد](integrity/README.md)
 
 مقطع لمسابقة نزاهة: مشهد بكسل، وثلاث ركائز، وعهد من أربعة التزامات.
+
+1:08 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v6) · [التفاصيل واللقطات](integrity/README.md)
 
 <p align="center" dir="rtl">
 <a href="integrity/README.md"><img src="previews/integrity-02.jpg" width="49%" alt="مشهد بكسل: اختار الأمانة فأضاء الطريق"></a>
@@ -72,6 +93,8 @@
 
 أربعة محاور تعرّف بالميثاق، من الوعي به إلى المتابعة والتقويم.
 
+2:18 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v7) · [التفاصيل واللقطات](teaching-ethics/README.md)
+
 <p align="center" dir="rtl">
 <a href="teaching-ethics/README.md"><img src="previews/teaching-ethics-01.jpg" width="49%" alt="التعليم رسالة قبل أن يكون مهنة"></a>
 <a href="teaching-ethics/README.md"><img src="previews/teaching-ethics-03.jpg" width="49%" alt="المحور الأول: الوعي بالميثاق"></a>
@@ -80,6 +103,8 @@
 ### [الرخصة المهنية للمعلم وأهميتها](teacher-license/README.md)
 
 ما هي الرخصة المهنية، ولماذا تهم المعلم، وما المعايير التي تقوم عليها.
+
+1:27 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v8) · [التفاصيل واللقطات](teacher-license/README.md)
 
 <p align="center" dir="rtl">
 <a href="teacher-license/README.md"><img src="previews/teacher-license-02.jpg" width="49%" alt="تعريف الرخصة المهنية"></a>
@@ -90,6 +115,8 @@
 
 رحلة تعلّم لا تتوقف: معنى التطوير المهني، وأثره على الطلاب، ودور المدرسة فيه.
 
+1:14 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v9) · [التفاصيل واللقطات](teacher-development/README.md)
+
 <p align="center" dir="rtl">
 <a href="teacher-development/README.md"><img src="previews/teacher-development-01.jpg" width="49%" alt="شاشة العنوان: التطوير المهني للمعلم وأهميته"></a>
 <a href="teacher-development/README.md"><img src="previews/teacher-development-04.jpg" width="49%" alt="رابعًا، حرص المدرسة على تطوير معلميها"></a>
@@ -99,6 +126,8 @@
 
 ثمانية أساليب للتقويم، وثلاث خطوات تجعل الحصة مميزة.
 
+1:40 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v10) · [التفاصيل واللقطات](assessment-methods/README.md)
+
 <p align="center" dir="rtl">
 <a href="assessment-methods/README.md"><img src="previews/assessment-methods-03.jpg" width="49%" alt="ثماني بطاقات لأساليب التقويم"></a>
 <a href="assessment-methods/README.md"><img src="previews/assessment-methods-04.jpg" width="49%" alt="ثلاث خطوات تصنع الفرق"></a>
@@ -107,6 +136,8 @@
 ### [التعلّم عبر اللعب](play-to-learn/README.md)
 
 تعريف بمسابقة تصميم الألعاب التعليمية، بأسلوب ألعاب البكسل القديمة.
+
+1:40 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v11) · [التفاصيل واللقطات](play-to-learn/README.md)
 
 <p align="center" dir="rtl">
 <a href="play-to-learn/README.md"><img src="previews/play-to-learn-01.jpg" width="24%" alt="شاشة العنوان: مسابقة التعلم عبر اللعب"></a>
@@ -121,6 +152,8 @@
 
 ما هي الموهبة، وفي أي مجالات تظهر، وكيف تنميها.
 
+1:29 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v12) · [التفاصيل واللقطات](giftedness/README.md)
+
 <p align="center" dir="rtl">
 <a href="giftedness/README.md"><img src="previews/giftedness-01.jpg" width="24%" alt="شاشة العنوان: الموهبة والموهوبون"></a>
 <a href="giftedness/README.md"><img src="previews/giftedness-02.jpg" width="24%" alt="مجالات الموهبة الأربعة"></a>
@@ -131,6 +164,8 @@
 ### [مسابقة كاوست للرياضيات](kaust-math/README.md)
 
 تعريف الطلاب بالمسابقة: ماذا يستفيدون منها، ورسومها ومواعيدها، وكيف يسجّلون.
+
+1:31 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v13) · [التفاصيل واللقطات](kaust-math/README.md)
 
 <p align="center" dir="rtl">
 <a href="kaust-math/README.md"><img src="previews/kaust-math-01.jpg" width="24%" alt="تعريف بمسابقة كاوست للرياضيات"></a>
@@ -143,6 +178,8 @@
 
 مسابقة التفكير المنطقي مع تحديين محلولين يجربهما المشاهد بنفسه.
 
+1:29 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v14) · [التفاصيل واللقطات](bebras/README.md)
+
 <p align="center" dir="rtl">
 <a href="bebras/README.md"><img src="previews/bebras-01.jpg" width="24%" alt="شاشة العنوان: بيبراس للمعلوماتية"></a>
 <a href="bebras/README.md"><img src="previews/bebras-02.jpg" width="24%" alt="التحدي الأول: أوامر القندس على الشبكة"></a>
@@ -154,6 +191,8 @@
 
 ورشة قدمها طالب لزملائه عن الاستفادة من الذكاء الاصطناعي في التعلّم والإبداع.
 
+1:06 · [شاهد المقطع](https://bayhaqi-library.netlify.app/#v15) · [التفاصيل واللقطات](claude-app/README.md)
+
 <p align="center" dir="rtl">
 <a href="claude-app/README.md"><img src="previews/claude-app-01.jpg" width="49%" alt="شاشة العنوان: شرح تطبيق كلود"></a>
 <a href="claude-app/README.md"><img src="previews/claude-app-02.jpg" width="49%" alt="طالب يشرح أمام شاشة الفصل"></a>
@@ -161,7 +200,7 @@
 
 ## مكتبة المقاطع
 
-موقع يجمع المقاطع كلها، وكل مقطع يشتغل داخل الصفحة. [ادخل الموقع](https://bayhaqi-library.netlify.app/)، أو شوف [تفاصيله وكوده](videos-library/README.md).
+موقع يجمع المقاطع كلها، ويعمل كل مقطع داخل الصفحة. [ادخل الموقع](https://bayhaqi-library.netlify.app/)، أو اطّلع على [تفاصيله وكوده](videos-library/README.md).
 
 <p align="center" dir="rtl">
 <a href="videos-library/README.md"><img src="previews/library-computer-top.jpg" width="49%" alt="الصفحة الأولى من مكتبة المقاطع"></a>
@@ -170,7 +209,7 @@
 
 ## باركودات المقاطع
 
-[ملف PDF جاهز للطباعة](barcodes/videos-barcodes.pdf) فيه باركود لكل مقطع، تصوّره بالجوال ويفتح لك. و[صفحاته هنا](barcodes/README.md).
+[ملف PDF جاهز للطباعة](barcodes/videos-barcodes.pdf) فيه باركود لكل مقطع، وجّه كاميرا الجوال عليه ويفتح المقطع. و[صفحاته هنا](barcodes/README.md).
 
 <p align="center" dir="rtl">
 <a href="barcodes/README.md"><img src="previews/barcodes-1.jpg" width="32%" alt="باركودات توعية ومناسبات، من 1 إلى 6"></a>
