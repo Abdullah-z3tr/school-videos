@@ -91,7 +91,7 @@
 
 ست نصائح للمذاكرة ويوم الاختبار، لكل نصيحة مكان: مكتب ومكتبة وغرفة نوم وشارع وقاعة اختبار.
 
-1:19 · [حمّل المقطع](final-exams/final-exams.mp4?raw=true) · [التفاصيل واللقطات](final-exams/README.md)
+1:19 · [شاهد المقطع](https://bayhaqi-final-exams.vercel.app/) · [التفاصيل واللقطات](final-exams/README.md)
 
 <p align="center" dir="rtl">
 <a href="final-exams/README.md"><img src="previews/final-exams-01.jpg" width="49%" alt="رف عليه ستة كتب مرقمة وعبارة ست نصايح"></a>
