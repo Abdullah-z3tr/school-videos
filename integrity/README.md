@@ -82,6 +82,6 @@
 
 © عبدالله الخنبشي. تقدر تستخدم المقطع ولقطاته **بإذني**، وتفاصيل الحقوق في [الصفحة الرئيسية](../README.md#الحقوق).
 
-[المقطع السابق](../anti-corruption-day/README.md) · [كل المقاطع](../README.md) · [المقطع التالي](../teaching-ethics/README.md)
+[المقطع السابق](../anti-corruption-day/README.md) · [كل المقاطع](../README.md) · [المقطع التالي](../final-exams/README.md)
 
 </div>
