@@ -108,6 +108,6 @@
 
 © عبدالله الخنبشي. تقدر تستخدم المقطع ولقطاته **بإذني**، وتفاصيل الحقوق في [الصفحة الرئيسية](../README.md#الحقوق).
 
-[المقطع السابق](../final-exams/README.md) · [كل المقاطع](../README.md) · [المقطع التالي](../teaching-ethics/README.md)
+[المقطع السابق](../final-exams/README.md) · [كل المقاطع](../README.md) · [المقطع التالي](../earth-and-space/README.md)
 
 </div>

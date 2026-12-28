@@ -90,6 +90,6 @@
 
 © عبدالله الخنبشي. تقدر تستخدم المقطع ولقطاته **بإذني**، وتفاصيل الحقوق في [الصفحة الرئيسية](../README.md#الحقوق).
 
-[المقطع السابق](../exam-cartoon/README.md) · [كل المقاطع](../README.md) · [المقطع التالي](../teacher-license/README.md)
+[المقطع السابق](../earth-and-space/README.md) · [كل المقاطع](../README.md) · [المقطع التالي](../teacher-license/README.md)
 
 </div>
